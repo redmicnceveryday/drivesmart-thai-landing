@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1832"/>
+      <stop offset="100%" style="stop-color:#162044"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0088cc"/>
+      <stop offset="50%" style="stop-color:#f5a623"/>
+      <stop offset="100%" style="stop-color:#ff6b6b"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Accent line -->
+  <rect x="0" y="620" width="1200" height="10" fill="url(#accent)"/>
+  <!-- Grid pattern -->
+  <g opacity="0.03" stroke="white" stroke-width="1">
+    <line x1="0" y1="0" x2="1200" y2="0" v-for="i in 20"/>
+  </g>
+  <!-- Logo area -->
+  <circle cx="100" cy="100" r="40" fill="#0088cc"/>
+  <text x="160" y="112" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white">DriveSmart Thai</text>
+  <!-- Main heading -->
+  <text x="600" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="white">Thai Driving License Test</text>
+  <text x="600" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="white">Practice in Telegram</text>
+  <!-- Subtitle -->
+  <text x="600" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="rgba(255,255,255,0.7)">DLT theory exam preparation — road signs, traffic rules,</text>
+  <text x="600" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="rgba(255,255,255,0.7)">exam simulation, progress tracking &amp; document guidance</text>
+  <!-- CTA button -->
+  <rect x="430" y="470" width="340" height="56" rx="12" fill="#0088cc"/>
+  <text x="600" y="506" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">Start Practice in Telegram 🚀</text>
+  <!-- Telegram logo mini -->
+  <circle cx="480" cy="498" r="10" fill="white" opacity="0.3"/>
+  <path d="M478 494 L482 500 L478 502" fill="#0088cc"/>
+</svg>
